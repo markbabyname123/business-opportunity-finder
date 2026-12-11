@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://business-opportunity-finder.pages.dev/sitemap.xml
